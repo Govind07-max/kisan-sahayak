@@ -6,6 +6,8 @@ Kisan Sahayak searches a local collection of official government and agricultura
 
 This project was built as a transparent, inspectable RAG application. It does **not** use LangChain, fine-tuning, agents, or multi-agent workflows.
 
+For a very simple explanation written for new teammates, see [PROJECT_EXPLAINED_SIMPLY.md](PROJECT_EXPLAINED_SIMPLY.md).
+
 ---
 
 ## Table of contents
